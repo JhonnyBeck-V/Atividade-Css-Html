@@ -1,0 +1,156 @@
+/* Estilos gerais e reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* --- Cabeçalho e Nova Logo --- */
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Removidas as bordas manuais, agora é apenas um container flex */
+.logo-box {
+    margin: 0 auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo para ajustar o tamanho da nova logo do cabeçalho */
+.main-logo-img {
+    width: 80px; /* Você pode aumentar ou diminuir esse valor para ajustar o tamanho ideal */
+    height: auto;
+    object-fit: contain;
+}
+
+.header h1 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #000;
+}
+
+/* --- Cartão Laranja Principal --- */
+.login-card {
+    background-color: #e3522f; 
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    color: white;
+}
+
+.login-card h2 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.auth-section {
+    margin-bottom: 25px;
+}
+
+/* --- Botões Sociais --- */
+.btn-social {
+    width: 100%;
+    background-color: white;
+    color: #555;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    cursor: pointer;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; 
+}
+
+.btn-social:hover {
+    background-color: #f1f1f1;
+}
+
+/* Estilo para as logos dos botões (Twitter/Google) */
+.social-img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.icon-placeholder {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border: 1px dashed #ccc; 
+    border-radius: 50%;
+    background-color: #eee;
+}
+
+/* --- Formulário de Login --- */
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.input-group input::placeholder {
+    color: #bbb;
+}
+
+/* Botão Entrar */
+.btn-submit {
+    width: 100%;
+    background-color: white;
+    color: #777;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.btn-submit:hover {
+    background-color: #f1f1f1;
+}
