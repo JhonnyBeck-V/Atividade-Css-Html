@@ -24,13 +24,12 @@ body {
     padding: 20px;
 }
 
-/* --- Cabeçalho e Nova Logo --- */
+/* --- Cabeçalho e Logo Principal --- */
 .header {
     text-align: center;
     margin-bottom: 25px;
 }
 
-/* Removidas as bordas manuais, agora é apenas um container flex */
 .logo-box {
     margin: 0 auto 10px;
     display: flex;
@@ -38,9 +37,9 @@ body {
     align-items: center;
 }
 
-/* Estilo para ajustar o tamanho da nova logo do cabeçalho */
+/* Ajuste de tamanho para a imagem da logo do cabeçalho */
 .main-logo-img {
-    width: 80px; /* Você pode aumentar ou diminuir esse valor para ajustar o tamanho ideal */
+    width: 80px; /* Altere esse valor se precisar de uma logo maior ou menor */
     height: auto;
     object-fit: contain;
 }
